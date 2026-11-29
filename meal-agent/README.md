@@ -2,7 +2,7 @@
 
 DSC4070 / DSE4070 course demo. One responsive website for desktop and phone. It is not a native app.
 
-Register with email and password, including the body profile, then the default page is **今日概覽 / Home**. Chat is its own page in the main navigation, not the page after login. Profile stays under **更多**. The phone layout uses a bottom tab bar. The desktop layout uses a sidebar and a three-column home. There is no Google login.
+Register with email and password, including the body profile, then the default page is Home. Chat is its own page in the main navigation, not the page after login. Profile stays under . The phone layout uses a bottom tab bar. The desktop layout uses a sidebar and a three-column home. There is no Google login.
 
 | Route | Page |
 | --- | --- |
@@ -92,10 +92,3 @@ npm run eval
 
 Writes `eval-output/results.json` and `results.csv`. Name accuracy is alias resolution against the cited table, not a photo study and not a clinical study. Calorie MAE/MAPE is only where a labeled row exists.
 
-## Phone path
-
-1. Open the HTTPS LAN URL, or a Cloudflare tunnel aimed at `http://127.0.0.1:8787`, and accept a certificate warning if you use the self-signed port.
-2. Register with email, password, height, weight, age, sex, activity, target weight, goal, training days, and the disclaimer checkbox. The app lands on `/home`.
-3. On a phone the bottom bar is 今日, 分析, 計劃, 聊天, 更多. On a wide window the same destinations are in the sidebar, and Home is three columns.
-4. On 分析, use 拍照, 相簿, or 開鏡頭. The multimodal AI returns nutrition estimates from the photo; confirm the name/grams to log them.
-5. 計劃 builds a cited day plan. 聊天 is its own page. 更多 opens 我的檔案.
